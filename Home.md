@@ -34,22 +34,27 @@ But any data that you can acquire with a sensor that works with a microcontrolle
 - And for a very thorough example with lots of comments, https://github.com/SignalK/SensESP/blob/master/examples/temperature_sender.cpp
 
 ### Simple Example
-To give you an idea how simple this can be, below are the FOUR LINES OF CODE that were written to output the value of a common 0 - 180 ohm variable resistor-type tank level sensor. (There’s other code in the program, of course, but it’s all boilerplate, nothing you have to write - this is the only sensor-specific code.) This example uses SensESP.
+To give you an idea how simple this can be, below are the FOUR LINES OF CODE that were written to output the value of a common 0 - 180 ohm variable resistor-type tank level sensor, as a percentage. (There’s other code in the program, of course, but it’s all boilerplate, nothing you have to write - this is the only sensor-specific code.) This example uses SensESP.
 
 ```
 // 1. connect to the only AnalogIn pin on an ESP8266
+
 AnalogInput* input = new AnalogInput();
 
-// 2. calculated ohm-to-level-percentage conversion rate
+// 2. calculated ohm-to-percentage conversion factor
+
 float scale = 0.001149425F;
 
  // 3. output a moving average of the last 10 AnalogReads
+
 MovingAverage* avg = new MovingAverage(10, scale); 
 
 // 4. Convert AnalogInput (ohms) to a moving average of tank level percentage,
 // which gets sent to Signal K with the appropriate display path
+
 input -> connectTo(avg) -> connectTo(new SKOutputNumber("tanks.fuel.0.currentLevel"));
 ```
+
 You can see the entire example at https://github.com/SignalK/SensESP/blob/master/examples/fuel_level_sensor/main.cpp
 
 
