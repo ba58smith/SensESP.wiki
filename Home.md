@@ -28,10 +28,10 @@ But any data that you can acquire with a sensor that works with a microcontrolle
 - maximum pitch and roll during a trip
 
 ### Additional Reading
-Signal K Server:http://signalk.org and https://github.com/SignalK
-SigkSens: https://github.com/mxtommy/SigkSens/wiki
-SensESP: https://github.com/SignalK/SensESP and https://github.com/SignalK/SensESP/tree/master/examples 
-and for a very thorough example with lots of comments, https://github.com/SignalK/SensESP/blob/master/examples/temperature_sender.cpp
+- Signal K Server:http://signalk.org and https://github.com/Signalk
+- SigkSens: https://github.com/mxtommy/SigkSens/wiki
+- SensESP: https://github.com/SignalK/SensESP and https://github.com/SignalK/SensESP/tree/master/examples 
+- And for a very thorough example with lots of comments, https://github.com/SignalK/SensESP/blob/master/examples/temperature_sender.cpp
 
 ### Simple Example
 To give you an idea how simple this can be, below are the FOUR LINES OF CODE that were written to output the value of a common 0 - 180 ohm variable resistor-type tank level sensor. (There’s other code in the program, of course, but it’s all boilerplate, nothing you have to write - this is the only sensor-specific code.) This example uses SensESP.
