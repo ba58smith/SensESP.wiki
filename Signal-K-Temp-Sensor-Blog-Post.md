@@ -24,7 +24,7 @@ After only a few projects, I have settled on the prototyping board called "strip
 ![Stripboard](https://user-images.githubusercontent.com/15186790/62544940-b703d980-b82e-11e9-89a4-b592ef8eda85.png)
 
 ### The Design Tool
-I've scratched out plenty of project ideas with a pencil and paper, but when it comes to designing something that you're going to actually build, I suggest you use some software created for that purpose. The only one I have experience with is called Fritzing. It's not perfect, and I'm not sure it's even being developed anymore, but it's free, and it's worked well for me to create schematics when necessary, and it works really well to design the physical layout of your project. I've included some screenshots from my Fritzing project to illustrate the project, and I think you'll see why I like it.
+I've scratched out plenty of project ideas with a pencil and paper, but when it comes to designing something that you're going to actually build, I suggest you use some software created for that purpose. The only one I have experience with is called Fritzing. It's not perfect, and I'm not sure it's even being developed anymore, but it's free, and it's worked well for me to create schematics when necessary, and it works *really* well to design the physical layout of your project. I've included some screenshots from my Fritzing project to illustrate the project, and I think you'll see why I like it.
 
 ![Fritzing schematic example](https://user-images.githubusercontent.com/15186790/62544989-d1d64e00-b82e-11e9-89d5-d4eec90b926b.png)
 
