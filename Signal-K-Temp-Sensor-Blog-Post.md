@@ -16,7 +16,7 @@ The DS18B20 is one of many temperature sensors that use the 1-Wire method of com
 ![DS18B20](https://user-images.githubusercontent.com/15186790/62544895-9cc9fb80-b82e-11e9-968c-c814a519b380.png)
 
 ### The Power Supply
-While there are a lot of ways to power a microcontroller project (battery, "wall wart", etc.), I decided I would tap into all the 12V wiring running all over the boat. I have now done this (converted 12V boat power to a clean 5V for the microcontroller) two different ways on two different projects, and I just purchased a "DC power shield" for the Wemos that I think I'm going to use from this point forward. In the details, I'll show you all three. 
+While there are a lot of ways to power a microcontroller project (battery, "wall wart", etc.), I decided I would tap into all the 12V wiring running all over the boat. I have now done this (converted 12V boat power to a clean 5V or 3.3V for the microcontroller) two different ways on two different projects, and I just purchased a "DC power shield" for the Wemos that I think I'm going to use from this point forward. In the details, I'll show you all three. 
 
 ### The Prototyping Board
 After only a few projects, I have settled on the prototyping board called "stripboard." (Also known as Veroboard.) I find it easy to design with, and easy to actually assemble projects on that will be able to be deployed permanently. But there's nothing magic about it - by all means, use whatever works for you. (If you want to buy stripboard, be sure that's what you're getting. It's NOT the same as other prototyping board that doesn't have all the holes in a single row connected to each other. See the video link at the end of this post.)
