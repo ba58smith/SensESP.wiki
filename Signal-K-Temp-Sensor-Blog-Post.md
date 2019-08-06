@@ -41,6 +41,7 @@ Let's start with the Fritzing view of the whole project, in the image below. At 
 ![Wemos inserted into headere](https://user-images.githubusercontent.com/15186790/62545120-13ff8f80-b82f-11e9-8fd1-b84b60fd7236.png)
 
 ![Solder side of stripboard](https://user-images.githubusercontent.com/15186790/62545170-31ccf480-b82f-11e9-8e0f-2cd262f3c01a.png)
+*The underside of the project, where all the soldering happens*
 
 The voltage regulator in this image is a very basic LM7805 fixed voltage regulator. If you look at the datasheet (ALWAYS look at the datasheet!), you'll see that it can take up to 35VDC input, and output a constant 5VDC, which is perfect for the Wemos. I tapped into the wires providing 12V and GND to one of my bilge pumps to provide the input into the voltage regulator. Also in the datasheet, you'll see that it recommends a couple of capacitors, so I put them in. The Wemos's onboard voltage regulator probably makes the capacitors unnecessary, but I put them in anyway. (See image below, from datasheet.)
 
@@ -64,10 +65,11 @@ The connection of the 1-Wire sensors' wires, and the 4.7K ohms resistor, is easi
 As described earlier, I'm using this to monitor four temperatures on the main engine in my boat: the case of the 12V alternator, the case of the 24V alternator, the coolant thermostat housing, and the elbow where the raw water is injected into the exhaust. In each case, I've used zip-ties or stainless safety wire to attach the sensor to the item being sensed (see image below), and I know that this doesn't give me exact temperatures. For example, if I wanted to get the exact temperature of the inside of the elbow where the raw water injects into the exhaust, I would have to drill a hole into the elbow and somehow insert the sensor into the coolant itself. For my puposes, zip-tying the sensor to the elbow provides me with readings that are CONSISTENT, and by using an infrared thermometer, I can easily determine the difference between the sensor's reading and the actual temperature. In my case, when the engine is fully warmed up, the temperature at the elbow is about 102 degrees Fahrenheit. The sensor outputs 96 degrees, because it's strapped to the outside of the elbow, and only a small part of it touches the elbow - the rest isn't touching anything other than the air. In the software, I simply add 6 degrees to the sensor output so that the displayed temperature is what I expect. Besides - as with so many things we monitor on engines, it's not the actual reading that we care about, it's knowing what's normal, and then monitoring to make sure the reading stays in the normal range. I also like having the displayed temperature of each thing be the same as the temperature I measure with my infrared thermometer, simply for consistency.
 
 ![12V alternator case sensor](https://user-images.githubusercontent.com/15186790/62545550-eb2bca00-b82f-11e9-882d-95b07b12e781.png)
+*12V alternator case sensor*
 
 ![24V alternator case sensor](https://user-images.githubusercontent.com/15186790/62545637-19110e80-b830-11e9-8e09-ec678885e681.png)
+*24V alternator case sensor*
 
-![24V alternator case sensor](https://user-images.githubusercontent.com/15186790/62545637-19110e80-b830-11e9-8e09-ec678885e681.png)
 
 ![Temp sensor on raw water elbow](https://user-images.githubusercontent.com/15186790/62545812-668d7b80-b830-11e9-8316-ec9701c7110d.png)
 
