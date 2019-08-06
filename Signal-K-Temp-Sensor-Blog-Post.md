@@ -41,6 +41,7 @@ Let's start with the Fritzing view of the whole project, in the image below. At 
 ![Wemos inserted into headere](https://user-images.githubusercontent.com/15186790/62545120-13ff8f80-b82f-11e9-8fd1-b84b60fd7236.png)
 
 ![Solder side of stripboard](https://user-images.githubusercontent.com/15186790/62545170-31ccf480-b82f-11e9-8e0f-2cd262f3c01a.png)
+
 *The underside of the project, where all the soldering happens*
 
 The voltage regulator in this image is a very basic LM7805 fixed voltage regulator. If you look at the datasheet (ALWAYS look at the datasheet!), you'll see that it can take up to 35VDC input, and output a constant 5VDC, which is perfect for the Wemos. I tapped into the wires providing 12V and GND to one of my bilge pumps to provide the input into the voltage regulator. Also in the datasheet, you'll see that it recommends a couple of capacitors, so I put them in. The Wemos's onboard voltage regulator probably makes the capacitors unnecessary, but I put them in anyway. (See image below, from datasheet.)
