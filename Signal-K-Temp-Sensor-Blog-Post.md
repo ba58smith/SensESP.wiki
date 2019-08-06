@@ -70,8 +70,11 @@ As described earlier, I'm using this to monitor four temperatures on the main en
 ![24V alternator case sensor](https://user-images.githubusercontent.com/15186790/62545637-19110e80-b830-11e9-8e09-ec678885e681.png)
 *24V alternator case sensor*
 
+![Thermostat housing sensor](https://user-images.githubusercontent.com/15186790/62548343-a0608100-b834-11e9-85fc-2daf83bc5cf1.png)
+*Coolant thermostat housing sensor*
 
 ![Temp sensor on raw water elbow](https://user-images.githubusercontent.com/15186790/62545812-668d7b80-b830-11e9-8316-ec9701c7110d.png)
+*Elbow where raw water is injected into engine exhaust*
 
 I found a location for the device that all of the DS18B20 cables can reach, and that doesn't vibrate much while the engine is running, and that's not especially hot. (The ambient temperature in my engine room at cruise is about 110 F, which is well under the maximum environmental temperature for the Wemos.) It's on the mounting base of my generator, only a foot away from the main engine. Then I simply drilled a hole in the stripboard and screwed it to the mounting location. I added an on-off switch to the 12V line that provides power to the device so that I can turn it off when the boat isn't running. (See picture below.)
 
@@ -82,16 +85,17 @@ That's about it for the hardware part of the project. In the next post, I'll des
 ### Helpful Links
 1. Link for each product mentioned.
 [Wemos D1 Mini product page](https://wiki.wemos.cc/products:d1:d1_mini)
-DS18B20 sensors on Amazon: https://smile.amazon.com/gp/product/B07CPTCZ65/
-1-Wire wikipedia page: https://en.wikipedia.org/wiki/1-Wire
-Long, detailed video of using stripboard: https://www.youtube.com/watch?v=DSk5DQhi1r0
-Video of using Fritzing to design a stripboard circuit: https://www.youtube.com/watch?v=MoDhyi4eNYo
-7805 fixed 5V voltage regulator, on Amazon: https://smile.amazon.com/Voltage-Regulator-Linear-L7805CV-Positive/dp/B07H9M9SFM/
-Adjustable buck converter I used, on Amazon: https://smile.amazon.com/gp/product/B0758ZTS61/
-Wemos DC power shield product page: https://wiki.wemos.cc/products:d1_mini_shields:dc_power_shield
-Fritzing home page: https://fritzing.org/home/
+[DS18B20 sensors on Amazon](https://smile.amazon.com/gp/product/B07CPTCZ65/)
+[1-Wire wikipedia page](https://en.wikipedia.org/wiki/1-Wire)
+[Long, detailed video of using stripboard](https://www.youtube.com/watch?v=DSk5DQhi1r0)
+[Video of using Fritzing to design a stripboard circuit](https://www.youtube.com/watch?v=MoDhyi4eNYo)
+[7805 fixed 5V voltage regulator on Amazon](https://smile.amazon.com/Voltage-Regulator-Linear-L7805CV-Positive/dp/B07H9M9SFM/)
+[Adjustable buck converter I used, on Amazon](https://smile.amazon.com/gp/product/B0758ZTS61/)
+[Wemos DC power shield product page](https://wiki.wemos.cc/products:d1_mini_shields:dc_power_shield)
+[Fritzing home page](https://fritzing.org/home/)
 
 2. Link for each forum I've joined and gotten good answers from. (You dont have to join most forums unless you want to post. Often, reading existing posts is all you need.)
-Signal K Development on Slack - this is a must! http://slack-invite.signalk.org/
-Arduino Forum: https://forum.arduino.cc/
-All About Circuits - excellent for project design questions: https://forum.allaboutcircuits.com/
+[Signal K Development on Slack - this is a must!](http://slack-invite.signalk.org/)
+[Arduino Forum](https://forum.arduino.cc/)
+[ESP8266 Forum](https://www.esp8266.com/viewforum.php?f=165)
+[All About Circuits - excellent for project design questions](https://forum.allaboutcircuits.com/)
