@@ -29,7 +29,7 @@ I've scratched out plenty of project ideas with a pencil and paper, but when it 
 ![Fritzing schematic example](https://user-images.githubusercontent.com/15186790/62544989-d1d64e00-b82e-11e9-89d5-d4eec90b926b.png)
 
 ### How Do You Learn This Stuff?
-In a word, Google. In a few more words, forums and datasheets. I've spent countless hours searching for, and reading about, the projects of other people who have used the microcontrollers, and libraries, and sensors, and every other component I'm interested in. I typically start looking for a tutorial, and can usually find something, although some are much better than others. I've also joined at least five different forums so I can post questions there. At the end of this post, I'll list some of them. But if you're going to sign up for anything, make it signalk-dev.slack.com.
+In a word, Google. In a few more words, forums and datasheets. I've spent countless hours searching for, and reading about, the projects of other people who have used the microcontrollers, and libraries, and sensors, and every other component I'm interested in. I typically start looking for a tutorial, and can usually find something, although some are much better than others. I've also joined at least five different forums so I can post questions there. At the end of this post, I'll list some of them. But if you're going to sign up for only one thing, make it the [Signal K Development workspace on Slack.com!](signalk-dev.slack.com)
 
 ### The Details
 Let's start with the Fritzing view of the whole project, in the image below. At the top, you see a voltage regulator with a couple of capacitors, providing 5V to the Wemos. On the bottom (see the close-up image), you see the four temperature sensors, with all of their like wires (3.3v power, ground, and data - red, black, and yellow wires) on the same strip of the stripboard, so that they all go to the same pin on the Wemos. The 1-Wire specification calls for a 4.7K ohm resistor between the data line and 3.3V, which you can see. The wires from the sensors attach to the project with screw termininals that are soldered to the stripboard. The Wemos attaches to the stripboard by plugging into two headers, which you can't see in this 2-D view of the project. You could solder it directly to the stripboard, but I much prefer to solder headers to the stripboard, solder pins to the Wemos, and plug the Wemos into the headers. (See the photo below.)
@@ -84,18 +84,18 @@ That's about it for the hardware part of the project. In the next post, I'll des
 
 ### Helpful Links
 1. Link for each product mentioned.
-[Wemos D1 Mini product page](https://wiki.wemos.cc/products:d1:d1_mini)
-[DS18B20 sensors on Amazon](https://smile.amazon.com/gp/product/B07CPTCZ65/)
-[1-Wire wikipedia page](https://en.wikipedia.org/wiki/1-Wire)
-[Long, detailed video of using stripboard](https://www.youtube.com/watch?v=DSk5DQhi1r0)
-[Video of using Fritzing to design a stripboard circuit](https://www.youtube.com/watch?v=MoDhyi4eNYo)
-[7805 fixed 5V voltage regulator on Amazon](https://smile.amazon.com/Voltage-Regulator-Linear-L7805CV-Positive/dp/B07H9M9SFM/)
-[Adjustable buck converter I used, on Amazon](https://smile.amazon.com/gp/product/B0758ZTS61/)
-[Wemos DC power shield product page](https://wiki.wemos.cc/products:d1_mini_shields:dc_power_shield)
-[Fritzing home page](https://fritzing.org/home/)
+* [Wemos D1 Mini product page](https://wiki.wemos.cc/products:d1:d1_mini)
+* [DS18B20 sensors on Amazon](https://smile.amazon.com/gp/product/B07CPTCZ65/)
+* [1-Wire wikipedia page](https://en.wikipedia.org/wiki/1-Wire)
+* [Long, detailed video of using stripboard](https://www.youtube.com/watch?v=DSk5DQhi1r0)
+* [Video of using Fritzing to design a stripboard circuit](https://www.youtube.com/watch?v=MoDhyi4eNYo)
+* [7805 fixed 5V voltage regulator on Amazon](https://smile.amazon.com/Voltage-Regulator-Linear-L7805CV-Positive/dp/B07H9M9SFM/)
+* [Adjustable buck converter I used, on Amazon](https://smile.amazon.com/gp/product/B0758ZTS61/)
+* [Wemos DC power shield product page](https://wiki.wemos.cc/products:d1_mini_shields:dc_power_shield)
+* [Fritzing home page](https://fritzing.org/home/)
 
 2. Link for each forum I've joined and gotten good answers from. (You dont have to join most forums unless you want to post. Often, reading existing posts is all you need.)
-[Signal K Development on Slack - this is a must!](http://slack-invite.signalk.org/)
-[Arduino Forum](https://forum.arduino.cc/)
-[ESP8266 Forum](https://www.esp8266.com/viewforum.php?f=165)
-[All About Circuits - excellent for project design questions](https://forum.allaboutcircuits.com/)
+* [Signal K Development on Slack - this is a must!](http://slack-invite.signalk.org/)
+* [Arduino Forum](https://forum.arduino.cc/)
+* [ESP8266 Forum](https://www.esp8266.com/viewforum.php?f=165)
+* [All About Circuits - excellent for project design questions](https://forum.allaboutcircuits.com/)
