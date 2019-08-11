@@ -4,7 +4,7 @@ There are two main bits of software involved - the Signal K Server, and what I'l
 
 The Sensor Software *could be* something that you write yourself. If you read the [Signal K specification](https://signalk.org/specification/1.3.0/doc/) and it makes perfect sense to you, then you might want to do just that. But if you're a more typical boater who's NOT a professional software developer, you'll probably want to tap into one of the Sensor Software projects that have already been developed, so that all you have to do is make the customizations necessary for the software to work with the specific sensors you want on your boat. The two projects that I'll cover in this post are called [SigkSens](https://github.com/mxtommy/SigkSens), and [SensESP](https://github.com/SignalK/SensESP). (If there are any others that are available, I'm not aware of them.)
 
-*** SigkSens ***
+### SigkSens
 SigkSens was started by Thomas St. Pierre (@mxtommy on the Signal K Slack workspace), then developed by him and Matti Airas (@mairas on Slack).
 * Compiled and uploaded to the microcontroller with the Arduino IDE or PlatformIO.
 * Runs on ESP8266-based microcontrollers for sure, and should work with ESP32-based microcontrollers.
@@ -25,7 +25,7 @@ SigkSens is installed as a typical (although complex) Arduino program, with one 
 
 `http://192.168.2.2/setSensorAttr?address=A0&attrName=a0&path=sensors.indoor.illumination'
 
-*** SensESP ***
+### SensESP
 SensESP was started by Matti Airas (@mairas), basing the wifi and Signal K connection stuff from SigkSens. Matti took the approach of making all of the functionality of SigkSens into a library that can be accessed in a short, mostly boilerplate `main.cpp` file. It uses the React framework, in which you, as the programmer, set up things that you want to monitor for changes, and the framework handles the monitoring. Lots of recent enhancements by Matti and Joel Kozikowski (@jkoz) have resulted in a programming method that's easy to understand and very flexible.
 * Compiled and uploaded to the microcontroller with PlatformIO.
 * Runs on ESP8266-based microcontrollers for sure, and should work with ESP32-based microcontrollers.
@@ -56,6 +56,7 @@ Both projects have a bit of a learning curve, which is to be expected. If you're
 
 Both projects support the two main "generic" sensor types: those that are accessed with analogRead() and digitalRead() - and that covers a LOT of sensor types that you may be interested in. (e.g., some temperature sensors, water/moisture sensors, motion detectors, light sensors, sound detectors, smoke and gas detectors, flame detectors, and more.) Both support the very common and very simple to use 1-Wire temperature sensors. SigkSens supports a few sensors that SensESP doesn't currently support, and SensESP supports GPS, which isn't currently supported by SigkSens. However, both projects are capable of supporting all of these sensors and a lot more, usually with only a small amount of additional programming.
 
-Conclusion: If all you want to do is deploy some basic sensor types around your boat and have them report to Signal K, either project is going to work great for that. If you're likely to get involved in the deeper programming aspects, such as adding code to support a new sensor, IMO, SensESP is probably a little better for that. My main engine temperature sensor runs SigkSens, and my main engine tachometer and alternator output monitor runs SensESP.
+### Conclusion
+If all you want to do is deploy some basic sensor types around your boat and have them report to Signal K, either project is going to work great for that. If you're likely to get involved in the deeper programming aspects, such as adding code to support a new sensor, IMO, SensESP is probably a little better for that. My main engine temperature sensor runs SigkSens, and my main engine tachometer and alternator output monitor runs SensESP.
 
 A cautionary note: this stuff can be addicting! You start with a couple of temperature sensors on your engine, and the next thing you know, you've got microcontrollers and sensors in every part of your boat, and ten more ideas bouncing around in your head. You have been warned.
