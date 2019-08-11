@@ -10,6 +10,7 @@ SigkSens was created by Thomas St. Pierre (@mxtommy on the Signal K Slack worksp
 * Runs on ESP8266-based microcontrollers for sure, and should work with ESP32-based microcontrollers.
 * Thoroughly documented on its [GitHub wiki page](https://github.com/mxtommy/SigkSens/wiki).
 * New versions can be uploaded to the microcontroller via wifi, using OTA (Over The Air) updating.
+
 Currently supports all of these sensors / sensor types:
 * Any sensor that can be read with analogRead()
 * Any sensor that can be read with digitalRead() (current state of a digital pin, and an interrupt counter on a digital pin)
