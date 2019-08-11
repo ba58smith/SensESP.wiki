@@ -5,7 +5,7 @@ There are two main bits of software involved - the Signal K Server, and what I'l
 The Sensor Software *could be* something that you write yourself. If you read the [Signal K specification](https://signalk.org/specification/1.3.0/doc/) and it makes perfect sense to you, then you might want to do just that. But if you're a more typical boater who's NOT a professional software developer, you'll probably want to tap into one of the Sensor Software projects that have already been developed, so that all you have to do is make the customizations necessary for the software to work with the specific sensors you want on your boat. The two projects that I'll cover in this post are called [SigkSens](https://github.com/mxtommy/SigkSens), and [SensESP](https://github.com/SignalK/SensESP). (If there are any others that are available, I'm not aware of them.)
 
 ### SigkSens
-SigkSens was started by Thomas St. Pierre (@mxtommy on the Signal K Slack workspace), then developed by him and Matti Airas (@mairas on Slack).
+SigkSens was created by Thomas St. Pierre (@mxtommy on the Signal K Slack workspace), then further developed by him, with help from Matti Airas (@mairas on Slack).
 * Compiled and uploaded to the microcontroller with the Arduino IDE or PlatformIO.
 * Runs on ESP8266-based microcontrollers for sure, and should work with ESP32-based microcontrollers.
 * Thoroughly documented on its [GitHub wiki page](https://github.com/mxtommy/SigkSens/wiki).
@@ -26,7 +26,7 @@ SigkSens is installed as a typical (although complex) Arduino program, with one 
 `http://192.168.2.2/setSensorAttr?address=A0&attrName=a0&path=sensors.indoor.illumination'
 
 ### SensESP
-SensESP was started by Matti Airas (@mairas), basing the wifi and Signal K connection stuff from SigkSens. Matti took the approach of making all of the functionality of SigkSens into a library that can be accessed in a short, mostly boilerplate `main.cpp` file. Lots of recent enhancements by Matti and Joel Kozikowski (@jkoz) have resulted in a programming method that's easy to understand and very flexible.
+SensESP was created by Matti Airas (@mairas), basing the wifi and Signal K connection stuff from SigkSens. Matti took the approach of making all of the functionality of SigkSens into a library that can be accessed in a short, mostly boilerplate `main.cpp` file. Lots of recent enhancements by Matti and Joel Kozikowski (@jkoz) have resulted in a programming method that's easy to understand and very flexible.
 * Compiled and uploaded to the microcontroller with PlatformIO.
 * Runs on ESP8266-based microcontrollers for sure, and should work with ESP32-based microcontrollers.
 * Documentation includes full Class documentation and a few very thoroughly commented examples.
