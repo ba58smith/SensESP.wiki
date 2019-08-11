@@ -10,14 +10,14 @@ SigkSens was started by Thomas St. Pierre (@mxtommy on the Signal K Slack worksp
 * Runs on ESP8266-based microcontrollers for sure, and should work with ESP32-based microcontrollers.
 * Thoroughly documented on its [GitHub wiki page](https://github.com/mxtommy/SigkSens/wiki).
 * New versions can be uploaded to the microcontroller via wifi, using OTA (Over The Air) updating.
-* Currently supports all of these sensors / sensor types:
-** Any sensor that can be read with analogRead()
-** Any sensor that can be read with digitalRead() (current state of a digital pin, and an interrupt counter on a digital pin)
-** 1-Wire temperature sensors
-** SHT30 temperature and humidity sensors
-** MPU925X 9-axis IMU
-** BMP280 barometric pressure sensors
-** ADS1115 4-channel analog-to-digital converter
+Currently supports all of these sensors / sensor types:
+* Any sensor that can be read with analogRead()
+* Any sensor that can be read with digitalRead() (current state of a digital pin, and an interrupt counter on a digital pin)
+* 1-Wire temperature sensors
+* SHT30 temperature and humidity sensors
+* MPU925X 9-axis IMU
+* BMP280 barometric pressure sensors
+* ADS1115 4-channel analog-to-digital converter
 
 Because you can use the Arduino IDE, it will immediately be familiar to a lot of electronics hobbyists. You have to add about a dozen libraries to your Arduino installation, but adding libraries is a normal part of working with Arduino, and the process is well documented in the SigkSens documentation. Configuring sensors with a long url in a browser is a bit complex at times, but you do it only once per sensor. A lot of sensor types are already supported. Documentation is very detailed, written to the level of a very basic Arduino user.
 
@@ -26,7 +26,7 @@ SigkSens is installed as a typical (although complex) Arduino program, with one 
 `http://192.168.2.2/setSensorAttr?address=A0&attrName=a0&path=sensors.indoor.illumination'
 
 ### SensESP
-SensESP was started by Matti Airas (@mairas), basing the wifi and Signal K connection stuff from SigkSens. Matti took the approach of making all of the functionality of SigkSens into a library that can be accessed in a short, mostly boilerplate `main.cpp` file. It uses the React framework, in which you, as the programmer, set up things that you want to monitor for changes, and the framework handles the monitoring. Lots of recent enhancements by Matti and Joel Kozikowski (@jkoz) have resulted in a programming method that's easy to understand and very flexible.
+SensESP was started by Matti Airas (@mairas), basing the wifi and Signal K connection stuff from SigkSens. Matti took the approach of making all of the functionality of SigkSens into a library that can be accessed in a short, mostly boilerplate `main.cpp` file. Lots of recent enhancements by Matti and Joel Kozikowski (@jkoz) have resulted in a programming method that's easy to understand and very flexible.
 * Compiled and uploaded to the microcontroller with PlatformIO.
 * Runs on ESP8266-based microcontrollers for sure, and should work with ESP32-based microcontrollers.
 * Documentation includes full Class documentation and a few very thoroughly commented examples.
@@ -51,10 +51,14 @@ SensESP is used as a library, so to the end user, there is only one program file
   pAnalogInput -> connectTo(new Linear(1.0, 0.0, "/sensors/indoor_illumination"))
                -> connectTo(new SKOutputNumber("sensors.indoor.illumination"));
 ```
+The `temperature_sender.cpp` example is complex, but very thoroughly documented, so it serves as an excellent tutorial.
 
+### Comparison
 Both projects have a bit of a learning curve, which is to be expected. If you're not familiar with either the Arduino IDE or PlatformIO, the former is probably simpler to learn, and only SigkSens can be used with the Arduino IDE. But PlatformIO isn't difficult, and it does have a lot more features - its ability to manage the libraries is a significant benefit, and its interface with the microcontroller is more robust.
 
 Both projects support the two main "generic" sensor types: those that are accessed with analogRead() and digitalRead() - and that covers a LOT of sensor types that you may be interested in. (e.g., some temperature sensors, water/moisture sensors, motion detectors, light sensors, sound detectors, smoke and gas detectors, flame detectors, and more.) Both support the very common and very simple to use 1-Wire temperature sensors. SigkSens supports a few sensors that SensESP doesn't currently support, and SensESP supports GPS, which isn't currently supported by SigkSens. However, both projects are capable of supporting all of these sensors and a lot more, usually with only a small amount of additional programming.
+
+Both projects use the React framework, in which you, as the programmer, set up things that you want to monitor for changes, and the framework handles the monitoring. However, if you're new to React (I was), I think its implementation in SensESP is more easily understood.
 
 ### Conclusion
 If all you want to do is deploy some basic sensor types around your boat and have them report to Signal K, either project is going to work great for that. If you're likely to get involved in the deeper programming aspects, such as adding code to support a new sensor, IMO, SensESP is probably a little better for that. My main engine temperature sensor runs SigkSens, and my main engine tachometer and alternator output monitor runs SensESP.
