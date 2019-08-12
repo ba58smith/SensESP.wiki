@@ -59,8 +59,6 @@ Both projects have a bit of a learning curve, which is to be expected. If you're
 
 Both projects support the two main "generic" sensor types: those that are accessed with analogRead() and digitalRead() - and that covers a LOT of sensor types that you may be interested in. (e.g., some temperature sensors, water/moisture sensors, motion detectors, light sensors, sound detectors, smoke and gas detectors, flame detectors, and more.) Both support the very common and very simple to use 1-Wire temperature sensors. SigkSens supports a few sensors that SensESP doesn't currently support, and SensESP supports GPS, which isn't currently supported by SigkSens. However, both projects are capable of supporting all of these sensors and a lot more, usually with only a small amount of additional programming.
 
-Both projects use the React framework, in which you, as the programmer, set up things that you want to monitor for changes, and the framework handles the monitoring. However, if you're new to React (I was), I think its implementation in SensESP is more easily understood.
-
 ### Conclusion
 If all you want to do is deploy some basic sensor types around your boat and have them report to Signal K, either project is going to work great for that. If you're likely to get involved in the deeper programming aspects, such as adding code to support a new sensor, IMO, SensESP is probably a little better for that. My main engine temperature sensor runs SigkSens, and my main engine tachometer and alternator output monitor runs SensESP.
 
