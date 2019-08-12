@@ -24,7 +24,7 @@ Because you can use the Arduino IDE, it will immediately be familiar to a lot of
 
 SigkSens is installed as a typical (although complex) Arduino program, with one main program file calling functions that are distributed among a lot of other program files. You don't even modify the main program - you modify the `config.h` file to enable the sensors you need, and once the program is compiled and uploaded to the microcontroller, then you configure each sensor. All the wifi and Signal K connection stuff is handled - you don't need to do anything to make it work. Here's a [link to the main program file on GitHub](https://github.com/mxtommy/SigkSens/blob/master/SigkSens/SigkSens.ino) for you to peruse. Below is the url that you would enter in a browser to configure SigkSens to read the value of a light sensor connected to the AnalogIn pin of the microcontroller, and output it to Signal K:
 
-`http://192.168.2.2/setSensorAttr?address=A0&attrName=a0&path=sensors.indoor.illumination'
+`http://192.168.2.2/setSensorAttr?address=A0&attrName=a0&path=sensors.indoor.illumination`
 
 ### SensESP
 SensESP was created by Matti Airas (@mairas), basing the wifi and Signal K connection stuff from SigkSens. Matti took the approach of making all of the functionality of SigkSens into a library that can be accessed in a short, mostly boilerplate `main.cpp` file. Lots of recent enhancements by Matti and Joel Kozikowski (@jkoz) have resulted in a programming method that's easy to understand and very flexible.
