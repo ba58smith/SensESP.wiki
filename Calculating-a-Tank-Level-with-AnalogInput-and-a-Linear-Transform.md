@@ -64,8 +64,9 @@ To calculate the offset, we just multiply empty_value x multiplier, then make it
 * offset = -0.045365
 
 Proof:
-* Empty = 43 x 0.001055 = 0.045365 + (-0.045365) = 0.000
-* Full = 991 x 0.001055 = 1.045505 + (-0.045365) = 1.00014 (round to 1.000)
+* Output = AnalogInput value x multiplier + offset
+* Empty = 43 x 0.001055 + (-0.045365) = 0.000
+* Full = 991 x 0.001055 + (-0.045365) = 1.00014 (round to 1.000)
 * Half-full =
 * (empty_value + full_value) / 2 x multiplier + offset
 * (43 + 991) / 2 x 0.001055 + (-0.045365) = 0.50007 (round to 0.5001)
