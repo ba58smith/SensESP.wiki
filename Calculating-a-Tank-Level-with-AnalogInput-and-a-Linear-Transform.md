@@ -12,7 +12,7 @@ auto* tank_level = new AnalogInput(pin, read_delay, config_path, 100);
 ```
 AnalogInput will convert any value from empty (0) to full (1023) into the proper percentage from empty (0) to full (100). Ta da!
 
-However... tank levels are *supposed* to be sent to Signal K as a "ratio" - a number between 0 and 1, where 0 is empty and 1 is full. So, instead of using 100 for the `output_scale`, use 1 to express the value as a ratio, so it will be sent to Signal K as some number between 0.0 and 1.0. (0.0 is "empty", 1.0 is "full", and 0.5 is "half full".)
+However... tank levels are supposed to be sent to Signal K as a "ratio" - a number between 0 and 1, where 0 is empty and 1 is full. So, instead of using 100 for the `output_scale`, use 1 to express the value as a ratio, so it will be sent to Signal K as some number between 0.0 and 1.0. (0.0 is "empty", 1.0 is "full", and 0.5 is "half full".)
 
 ### EXAMPLE 2: a sensor that outputs 0 when the tank is empty, but something less than 1023 when the tank is full
 It will be very unusual for your sensor to output its full scale value (1023 in our first example) when the tank is full. Far more likely is that it will output a value less than its full scale value - let's say it outputs 826 when the tank is full. To keep this relatively simple, we'll still assume the output is 0 when the tank is empty.
