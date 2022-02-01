@@ -36,6 +36,8 @@ auto* tank_level = new AnalogInput(pin, read_delay, config_path, 1.24);
 ``` 
 will convert any value from 0 - 826 into the appropriate ratio, 0.0 to 1.0.
 
+If you prefer to send your output as a percentage of fullness (0 to 100), rather than a ratio, just change the formula above to `output_scale = 102400 / range`.
+
 ### EXAMPLE 3: a sensor that outputs something other than 0 when the tank is empty
 Not only is it unlikely that your sensor will output 1023 when the tank is full, it's also unlikely to output 0 when the tank is empty. It's far more likely to output some small-ish value, like 43. When that happens, we're going to have to do two things to get our 0.0 to 1.0 scaled output: we have to get the proper scale, and we also have to have an `offset`, to compensate for the fact that empty = 43. 
 
@@ -86,6 +88,8 @@ auto* tank_level = new AnalogInput(pin, read_delay, analog_in_config_path);
 tank_level->connect_to(new Linear(0.001055, -0.45365))
           ->connect_to(new SKOutputFloat(sk_path));
 ```
+
+If you prefer to send your output as a percentage of fullness (0 to 100), rather than a ratio, just change the formula for calculating the `multiplier` above to `multiplier = 100 / range`, and use all other formulas as above.
 
 ### ADVANCED EXAMPLE: Outputting something other than a percentage or a ratio (number of "flushes" for a blackwater tank)
 You may not always want to see your output as a percentage. In the case of a blackwater tank, it might be more useful to express the level in terms of "flushes", so that you'll know how many more times you can flush the head before you have to pump out. (This is how the author does it, and trust the author - it works really well!) The only difference in this example is that instead of using 1.0 (ratio) in the formulas, you use the number of flushes that represents a full tank. This will be only an estimate, as each flush isn't exactly the same volume as every other flush, but it's close enough. Here's how you do it:
